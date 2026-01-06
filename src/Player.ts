@@ -3,7 +3,7 @@ import { Bullet } from './Bullet';
 import { Utils } from './utils';
 
 export class Player extends Entity {
-    speed: number = 300;
+    speed: number = 500;
     fireTimer: number = 0;
     fireRate: number = 0.15; // Seconds between shots
     canvasWidth: number;
